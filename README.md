@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Falah%20Alshidi&fontSize=52&fontColor=ffffff&desc=Full-Stack%20%26%20AI%20Developer&descSize=20&descAlignY=62" width="100%" alt="Falah Alshidi - Full-Stack and AI Developer" />
+# Falah Alshidi
+
+### Full-Stack & AI Developer
 
 **Software Developer @ [Nuqta AI](https://nuqtai.com)** · Software Engineering Student @ Sohar University · 🇴🇲 Oman
 
@@ -20,12 +22,6 @@ I build web, mobile and desktop products powered by AI, from the interface to th
 - 🎤 Delivered **3 workshops** on building websites with AI, with **250+ registrants**
 - 🏆 Best Entrepreneurial Idea, Sohar University (2026)
 
-<div dir="rtl">
-
-مطور تطبيقات ومواقع وحلول ذكاء اصطناعي، ومقدم ورشات تقنية. أعمل على منظومة **مبيان** في نقطة، وأحب تحويل الأفكار إلى منتجات تحل مشاكل حقيقية.
-
-</div>
-
 ---
 
 ## 🛠️ Tech Stack
@@ -35,12 +31,12 @@ I build web, mobile and desktop products powered by AI, from the interface to th
 
 ### Frontend & Mobile
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" alt="react,nextjs,tailwind,vite" />
-<br/>
+
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 
 ### Backend & Databases
 <img src="https://skillicons.dev/icons?i=nodejs,firebase,supabase,postgres" alt="nodejs,firebase,supabase,postgres" />
-<br/>
+
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge) ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
 
 ### AI
@@ -48,7 +44,7 @@ I build web, mobile and desktop products powered by AI, from the interface to th
 
 ### Tools
 <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,netlify" alt="git,github,gitlab,vscode,netlify" />
-<br/>
+
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white) ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 ---
@@ -83,8 +79,7 @@ I build web, mobile and desktop products powered by AI, from the interface to th
 
 <div align="center">
 
-### Open to collaboration and new opportunities · دائماً مستعد لفرص التعاون
+### Open to collaboration and new opportunities
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
 
 </div>
